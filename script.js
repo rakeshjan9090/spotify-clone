@@ -9,6 +9,7 @@ let masterSongName = document.getElementById('masterSongName');
 let songItems = Array.from(document.getElementsByClassName('songItem'));
 
 let songs = [
+	{songName: "Krrish 3 - Raghupati Raghav", filePath: "song/0.mp3", coverPath: "covers/cover0.jpg"},
 	{songName: "diya_aur_baati_hum....(128k)", filePath: "song/1.mp3", coverPath: "covers/cover1.jpg"},
 	{songName: "Har Funn Maula - Koi Jaane Na", filePath: "song/2.mp3", coverPath: "covers/cover2.jpg"},
 	{songName: "Guilty - Karan Aujla", filePath: "song/3.mp3", coverPath: "covers/cover3.jpg"},
@@ -17,7 +18,6 @@ let songs = [
 	{songName: "Mummy Kassam - Coolie No 1", filePath: "song/6.mp3", coverPath: "covers/cover6.jpg"},
 	{songName: "Jai Veeru - Khasa Aala Chahar", filePath: "song/7.mp3", coverPath: "covers/cover7.jpg"},
 	{songName: "Saiyyonee - Yasser Desai", filePath: "song/8.mp3", coverPath: "covers/cover8.jpg"},
-	{songName: "Krrish 3 - Raghupati Raghav", filePath: "song/08.mp3", coverPath: "covers/cover8.jpg"},
 ]
 
 songItems.forEach((element, i)=>{
